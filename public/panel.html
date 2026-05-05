@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel - Xiaoji Cloud</title>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="panel-page">
+  <aside class="client-side">
+    <a class="brand" href="/"><span>X</span>Xiaoji Cloud</a>
+    <div class="side-lang"><button data-lang="zh">中文</button><button data-lang="en">EN</button></div>
+    <nav>
+      <a class="active" href="#overview">Overview</a>
+      <a href="#instances">Servers</a>
+      <a href="#orders">Orders</a>
+      <a href="/order.html">Deploy VPS</a>
+    </nav>
+    <button id="logoutBtn">Sign out</button>
+  </aside>
+  <main class="client-main">
+    <section class="client-hero" id="overview">
+      <div>
+        <p class="eyebrow">Customer Panel</p>
+        <h1 id="userEmail">Loading</h1>
+        <p data-i18n="panelDesc">Deploy NAT VPS, review payment status, manage SSH connection info, and collect daily rewards.</p>
+      </div>
+      <a class="primary" href="/order.html" data-i18n="deployServer">Deploy a server</a>
+    </section>
+    <section class="metric-grid">
+      <article class="metric-card"><span>Balance</span><b id="balance">¥0.00</b><small data-i18n="balanceHint">签到奖励和账户余额</small></article>
+      <article class="metric-card"><span>Servers</span><b id="serverCount">0</b><small data-i18n="serversHint">已开通实例数量</small></article>
+      <article class="metric-card"><span>Orders</span><b id="orderCount">0</b><small data-i18n="ordersHint">全部订单记录</small></article>
+      <article class="metric-card action"><span>Daily Check-in</span><button id="checkinBtn">Check in</button><small id="checkinText">领取今日奖励</small></article>
+    </section>
+    <section class="client-grid">
+      <article class="client-card" id="instances"><div class="card-title"><h2>Cloud servers</h2><a href="/order.html">New VPS</a></div><div id="instancesList"></div></article>
+      <article class="client-card" id="orders"><div class="card-title"><h2>Billing orders</h2><a href="/order.html">Buy more</a></div><div id="ordersList"></div></article>
+    </section>
+  </main>
+  <script src="/assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "metricsIntervalMs": 30000,
+    "sessionTtlHours": 12
+  },
+  "database": {
+    "driver": "mysql",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "nat_panel",
+    "password": "change-this-password",
+    "database": "nat_panel",
+    "connectionLimit": 10
+  },
+  "security": {
+    "cookieName": "nat_admin_session",
+    "userCookieName": "nat_user_session",
+    "cookieSecure": false
+  },
+  "site": {
+    "name": "Xiaoji Cloud",
+    "baseUrl": "https://your-panel-domain"
+  },
+  "mail": {
+    "host": "smtp.example.com",
+    "port": 465,
+    "secure": true,
+    "user": "no-reply@example.com",
+    "password": "smtp-password",
+    "from": "Xiaoji Cloud <no-reply@example.com>"
+  },
+  "epay": {
+    "apiUrl": "https://pay.example.com/submit.php",
+    "queryUrl": "https://pay.example.com/api.php",
+    "pid": "your-pid",
+    "key": "your-key",
+    "notifyUrl": "https://your-panel-domain/api/pay/notify",
+    "returnUrl": "https://your-panel-domain/panel.html"
+  },
+  "checkin": {
+    "dailyPoints": 1
+  },
+  "lifecycle": {
+    "expiredInstancePolicy": "suspend",
+    "scanIntervalMs": 60000
+  },
+  "admin": {
+    "username": "admin",
+    "passwordHash": "run npm run init-config to generate this"
+  }
+}

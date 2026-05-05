@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create Account - Xiaoji Cloud</title><link rel="stylesheet" href="/assets/site.css"></head>
+<body class="auth-page">
+  <a class="brand floating" href="/"><span>X</span>Xiaoji Cloud</a>
+  <div class="lang-switch"><button data-lang="zh">中文</button><button data-lang="en">EN</button></div>
+  <section class="auth-shell">
+    <aside class="auth-art">
+      <div class="auth-status register-status">
+        <div class="status-top"><span class="dot"></span>Account Provision</div><h3>Email verified deploy flow</h3>
+        <ol class="steps"><li><b>01</b> Enter email</li><li><b>02</b> Send 6-digit code</li><li><b>03</b> Verify and receive password</li></ol>
+        <pre>Mail
+Verification code sent.
+
+Account
+Initial password delivered.
+
+Panel
+Ready to deploy VPS.</pre>
+      </div>
+      <div class="auth-copy"><p>CREATE ACCOUNT</p><h1>We'll email you an initial password to get started.</h1></div>
+    </aside>
+    <main class="auth-main"><form class="auth-card" id="registerForm"><p class="eyebrow">Create Account</p><h2 data-i18n="createAccount">Create an account</h2><p class="auth-desc" data-i18n="registerDesc">输入邮箱获取验证码。验证成功后，系统会再发送一封带初始密码的邮件。</p><label>Email</label><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label data-i18n="emailCode">Email verification code</label><div class="inline"><input name="code" placeholder="6-digit code" required><button type="button" id="sendCode" data-i18n="sendCode">Send code</button></div><p class="form-help" data-i18n="codeHelp">Enter your email, then click Send code to receive a 6-digit verification code.</p><label data-i18n="inviteCode">Invite code</label><input name="inviteCode" placeholder="Optional"><button class="primary full" data-i18n="signUp">Sign Up</button><p id="message" class="hint"></p><div class="auth-link"><span data-i18n="hasAccount">Already have an account?</span> <a href="/login.html" data-i18n="signIn">Sign in</a></div></form></main>
+  </section>
+  <script src="/assets/site.js"></script>
+</body>
+</html>

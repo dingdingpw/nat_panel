@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sign In - Xiaoji Cloud</title><link rel="stylesheet" href="/assets/site.css"></head>
+<body class="auth-page">
+  <a class="brand floating" href="/"><span>X</span>Xiaoji Cloud</a>
+  <div class="lang-switch"><button data-lang="zh">中文</button><button data-lang="en">EN</button></div>
+  <section class="auth-shell">
+    <aside class="auth-art">
+      <div class="auth-status">
+        <div class="status-top"><span class="dot"></span>Server Online</div><h3>vm-hk-03a41</h3>
+        <div class="mini-grid"><span>CPU <b>42%</b></span><span>RAM <b>68%</b></span><span>Disk <b>21%</b></span></div>
+        <div class="regions"><b>Regions</b><em>HK</em><em>SG</em><em>TYO</em><em>LAX</em><em>FRA</em></div>
+        <pre>$ ssh root@vm-hk-03a41
+Connection established.
+$ uptime
+up 42 days, load 0.18
+$ _</pre>
+      </div>
+      <div class="auth-copy"><p>HYTRON STYLE PANEL</p><h1>High-performance NAT VPS, deployed instantly.</h1></div>
+    </aside>
+    <main class="auth-main"><form class="auth-card" id="loginForm"><p class="eyebrow">Account Access</p><h2 data-i18n="loginTitle">Welcome back</h2><p class="auth-desc" data-i18n="loginDesc">Enter your credentials to access the panel.</p><label>Email</label><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label>Password</label><input name="password" type="password" autocomplete="current-password" placeholder="Initial password from email" required><button class="primary full" data-i18n="signIn">Sign In</button><p id="message" class="hint"></p><div class="auth-link"><span data-i18n="noAccount">Don't have an account?</span> <a href="/register.html" data-i18n="signUp">Sign up</a></div></form></main>
+  </section>
+  <script src="/assets/site.js"></script>
+</body>
+</html>

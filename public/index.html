@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiaoji Cloud - NAT VPS</title>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site-top">
+    <a class="brand" href="/"><span>X</span>Xiaoji Cloud</a>
+    <nav><a href="#pricing" data-i18n="pricing">价格</a><a href="/order.html" data-i18n="configureVps">配置实例</a><a href="/login.html" data-i18n="login">登录</a><a class="pill" href="/register.html" data-i18n="createAccount">创建账号</a><button data-lang="zh">中文</button><button data-lang="en">EN</button></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NAT VPS / Instant Provision</p>
+        <h1>Launch NAT VPS without waiting.</h1>
+        <p data-i18n="heroDesc">选择地区、查看实时套餐、完成支付后自动开通容器。SSH、流量、端口转发和资源状态都在用户面板里集中管理。</p>
+        <div class="hero-actions"><a class="primary" href="/order.html" data-i18n="startConfig">开始配置</a><a class="ghost" href="#pricing" data-i18n="viewPricing">查看价格</a></div>
+      </div>
+      <div class="server-card">
+        <div class="server-line"><span>Starter estimate</span><b id="starterPrice">-- / 月</b></div>
+        <div class="meter"><i style="width:42%"></i></div>
+        <dl><dt>CPU</dt><dd id="starterCpu">--</dd><dt>RAM</dt><dd id="starterRam">--</dd><dt>Disk</dt><dd id="starterDisk">--</dd><dt>Traffic</dt><dd id="starterTraffic">--</dd></dl>
+      </div>
+    </section>
+    <section class="features">
+      <article><b>Instant</b><h3 data-i18n="autoProvision">自动开通</h3><p data-i18n="autoProvisionDesc">订单支付成功后调用现有物理机调度和容器创建流程。</p></article>
+      <article><b>Account</b><h3 data-i18n="emailRegister">邮箱注册</h3><p data-i18n="emailRegisterDesc">邮箱验证码验证成功后，再发送包含初始密码的邮件。</p></article>
+      <article><b>Panel</b><h3 data-i18n="clientPanel">用户面板</h3><p data-i18n="clientPanelDesc">查看订单、实例 SSH 信息、签到奖励和支付入口。</p></article>
+    </section>
+    <section id="pricing" class="pricing"><div><p class="eyebrow">Public pricing</p><h2>Show the price before customers pay.</h2></div><div class="plans" id="plans"></div></section>
+  </main>
+  <footer>© 2026 Xiaoji Cloud · <a href="/admin.html">Admin</a></footer>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
